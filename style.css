@@ -1,0 +1,74 @@
+/* Fondo base */
+body {
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;
+  background: radial-gradient(circle at top, #ffdde1, #ee9ca7);
+  font-family: 'Segoe Script', cursive;
+}
+
+/* Lienzo para el corazón de neón */
+#heartCanvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+/* Contenedor de elementos */
+#container {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 2;
+}
+
+/* Palabras románticas */
+.word {
+  position: absolute;
+  color: white;
+  background: rgba(255, 51, 102, 0.9);
+  padding: 10px 25px;
+  border-radius: 25px;
+  box-shadow: 0 0 20px rgba(255, 51, 153, 0.5);
+  font-size: 1.6em;
+  text-align: center;
+  user-select: none;
+  animation: fall linear;
+}
+
+/* Animación de caída */
+@keyframes fall {
+  from {
+    transform: translateY(-10vh);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(110vh);
+    opacity: 0;
+  }
+}
+
+/* Imágenes pequeñas (símbolos) */
+.symbol {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  animation: fall linear;
+  filter: drop-shadow(0 0 8px rgba(255, 100, 150, 0.8));
+}
+
+/* Imágenes grandes (fotos de pareja) */
+.photo {
+  position: absolute;
+  width: 180px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 0 15px rgba(255, 51, 153, 0.5);
+  animation: fall linear;
+}
